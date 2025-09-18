@@ -1,0 +1,20 @@
+<resources>
+    <string name="app_name">Automate On Google Map</string>
+    <string name="title_home">Home</string>
+    <string name="title_dashboard">Dashboard</string>
+    <string name="title_notifications">Notifications</string>
+    <string name="msg_welcome">Welcome to the app</string>
+
+    <string name="txt_enable_or_disable_accessibility_setting">Enable/Disable Accessibility Setting</string>
+    <string name="txt_open_setting">Open Setting</string>
+    <string name="txt_go_to_google_maps">Go To Google Maps</string>
+    <string name="txt_google_maps">Google Maps</string>
+    <string name="map_accessibility_service_des">Automate Google Maps Service</string>
+    <string name="search_bar_text">Search here</string>
+    <string name="txt_kl_eco_city">KL Eco City</string>
+    <string name="txt_kl_eco_city_menara_2">KL Eco City - Menara 2</string>
+
+    <string name="txt_search">Search</string>
+    <string name="title_activity_toast">ToastActivity</string>
+
+</resources>
